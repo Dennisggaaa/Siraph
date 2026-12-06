@@ -117,7 +117,7 @@ void onFrame(EGLDisplay display, EGLSurface surface) {
         g_surfaceW = w;
         g_surfaceH = h;
         // Notify ESP module of screen dimensions
-        astra::esp::setScreen(static_cast<float>(w), static_cast<float>(h));
+        ::astra::esp::setScreen(static_cast<float>(w), static_cast<float>(h));
     }
 
     // Handle resize
@@ -125,7 +125,7 @@ void onFrame(EGLDisplay display, EGLSurface surface) {
         g_surfaceW = w;
         g_surfaceH = h;
         ImGui::GetIO().DisplaySize = ImVec2(static_cast<float>(w), static_cast<float>(h));
-        astra::esp::setScreen(static_cast<float>(w), static_cast<float>(h));
+        ::astra::esp::setScreen(static_cast<float>(w), static_cast<float>(h));
     }
 
     // Begin ImGui frame
